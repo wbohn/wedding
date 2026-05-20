@@ -1,0 +1,16 @@
+﻿@namespace Wedding.Components.Invitation
+
+<div class="text-center mb-4">
+    <MudText Typo="Typo.h2">
+        @Title
+    </MudText>
+
+    <MudText Typo="Typo.h5">
+        @Subtext
+    </MudText>
+</div>
+
+@code {
+    [Parameter] public string Title { get; set; } = "Bill & Emily";
+    [Parameter] public string Subtext { get; set; } = string.Empty;
+}

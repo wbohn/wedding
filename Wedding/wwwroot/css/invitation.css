@@ -1,0 +1,24 @@
+﻿/* Shared invitation styles used by multiple pages/components */
+.invitation-paper {
+    padding: 40px;
+    margin: 40px auto;
+    max-width: 800px; /* unified width */
+}
+
+/* Ensure two-column rows keep consistent spacing between rows */
+.invitation-paper .mud-grid > .mud-item + .mud-item,
+.invitation-paper .mud-grid + .mud-grid {
+    margin-top: 12px;
+}
+
+/* Section headers (consistent vertical rhythm) */
+.invitation-paper .mud-typography.mud-typography-h4 {
+    margin-top: 28px;
+}
+
+.action-link {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+}

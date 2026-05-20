@@ -1,0 +1,43 @@
+﻿@page "/"
+@using Wedding.Components.Invitation
+
+<!-- OUTER PAPER WRAPPER (THE INVITATION) -->
+<MudPaper Class="invitation-paper" Elevation="4">
+    <MudContainer >
+        <Header Subtext="October 10, 2026 — Easley, SC" />
+        <!-- WEDDING DAY -->
+        <SectionHeader Title="Wedding Day" />
+        <div class="mb-8">
+            <!-- CEREMONY -->
+            <EventLocation Title="Ceremony"
+                             TimeAndPlace="3:00 PM — Lakeside Chapel"
+                             Address="123 Lakeview Drive, Chicago" />
+            <!-- RECEPTION -->
+            <EventLocation Title="Reception"
+                             TimeAndPlace="5:00 PM — Harbor Hall"
+                             Address="456 Harbor Street, Chicago" />
+        </div>
+
+        <MudDivider Class="my-4" />
+
+        <!-- SUNDAY -->
+        <SectionHeader Title="Sunday" />
+        <EventLocation Title="Brunch"
+                         TimeAndPlace="10:00 AM — Garden Terrace Café"
+                         Address="789 Blossom Lane, Chicago" />
+        
+        <MudDivider Class="my-4 mt-8" />
+        
+        <!-- THINGS -->
+        <div class="mb-8">
+            <MudText Typo="Typo.h6" Class="action-link mt-8">
+                <a href="/menu" target="_self" class="action-link">Menu</a>
+            </MudText>
+            <MudText Typo="Typo.h6" Class="action-link mt-8">
+                <a href="/attractions" target="_self" class="action-link">While you're near</a>
+            </MudText>
+        </div>
+
+    </MudContainer>
+</MudPaper>
+

@@ -1,0 +1,69 @@
+﻿@page "/attractions"
+@using Wedding.Components.Invitation
+
+<MudPaper Class="invitation-paper" Elevation="4">
+    <MudContainer>
+        <Header Subtext="While you're near — Easley, SC" />
+
+        <SectionHeader Title="Things to do" />
+
+        <MudGrid Justify="Justify.FlexStart" AlignItems="Center" Gutter="false">
+            <MudItem>
+                <MudText Typo="Typo.h6" Class="action-link">
+                    <a href="/necessities" class="action-link">Necessities</a>
+                </MudText>
+            </MudItem>
+
+            <MudItem>
+                <MudText Typo="Typo.h6" Class="action-link">
+                    <a href="https://www.visitgreenvillesc.com" target="_blank" class="action-link">
+                        Visit Greenville
+                    </a>
+                </MudText>
+            </MudItem>
+        </MudGrid>
+
+        <MudDivider Class="my-4" />
+
+
+        <AttractionItem Title="Mice on Main"
+                        Description="Scavenger hunt along Main Street to find tiny bronze mice"
+                        Url="https://www.visitgreenvillesc.com/mice-on-main/"
+                        Address="Main St, Greenville, SC 29601" />
+
+        <AttractionItem Title="Swamp Rabbit Trail"
+                        Description="Greenville’s signature multi‑use greenway following the Reedy River"
+                        Url="https://www.greenvillesc.gov/316/Swamp-Rabbit-Trail"
+                        Address="205 Cedar Lane Rd, Greenville, SC 29611" />
+
+   
+        <AttractionItem Title="The Children's Museum of the Upstate"
+                        Description="Three-story, hands-on children’s museum with interactive exhibits in science, art, and engineering"
+                        Url="https://tcmupstate.org/greenville/"
+                        Address="300 College St, Greenville, SC 29601" />
+
+        <AttractionItem Title="Greenville Zoo"
+                        Description="Walkable zoo in Cleveland Park"
+                        Url="https://www.greenvillezoo.com/"
+                        Address="150 Cleveland Park Dr, Greenville, SC 29601" />
+
+        <AttractionItem Title="Conestee Nature Preserve"
+                        Description="400+ acre preserve with boardwalks, wetlands, and shaded forest trail"
+                        Url="https://www.conesteepreserve.org/"
+                        Address="840 Mauldin Rd, Greenville, SC 29607" />
+
+        <AttractionItem Title="Doodle Trail"
+                        Description="Scenic paved rail-trail connecting Easley and Pickens"
+                        Url="https://www.doodletrail.com/"
+                        Address="320 Pumpkintown Hwy, Pickens, SC 29671" />
+
+        <AttractionItem Title="Falls Park on the Reedy"
+                        Description="Beautiful downtown park with gardens, waterfalls, and the iconic Liberty Bridge"
+                        Url="https://www.greenvillesc.gov/167/Falls-Park"
+                        Address="601 S Main St, Greenville, SC 29601" />
+    </MudContainer>
+</MudPaper>
+
+@code {
+
+}
