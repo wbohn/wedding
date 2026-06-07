@@ -5,6 +5,22 @@
     max-width: 800px; /* unified width */
 }
 
+/* Mobile adjustments: reduce top space and tighten padding */
+@media (max-width: 480px) {
+    .invitation-paper {
+        padding: 20px;
+        margin: 16px auto; /* less top/bottom space on mobile */
+        max-width: calc(100% - 32px);
+    }
+
+    /* If the layout uses the utility class 'pt-16' add a mobile override.
+       This targets both the utility class and MudBlazor's mud-main-content with that class. */
+    .pt-16,
+    .mud-main-content.pt-16 {
+        padding-top: 1rem !important; /* reduce header/top-gap on phones */
+    }
+}
+
 /* Ensure two-column rows keep consistent spacing between rows */
 .invitation-paper .mud-grid > .mud-item + .mud-item,
 .invitation-paper .mud-grid + .mud-grid {
@@ -21,4 +37,9 @@
     text-decoration: underline;
     text-underline-offset: 2px;
     text-decoration-thickness: 1px;
+}
+
+/* Hide WS status messages*/
+.components-reconnect-show, .components-reconnect-failed, .components-reconnect-rejected {
+    display: none;
 }

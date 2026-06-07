@@ -7,20 +7,16 @@
 
         <SectionHeader Title="Things to do" />
 
-        <MudGrid Justify="Justify.FlexStart" AlignItems="Center" Gutter="false">
-            <MudItem>
-                <MudText Typo="Typo.h6" Class="action-link">
-                    <a href="/necessities" class="action-link">Necessities</a>
-                </MudText>
-            </MudItem>
+        <MudGrid>
+            <ActionItem LinkUrl="/necessities"
+                LinkText="Necessities" />
 
-            <MudItem>
-                <MudText Typo="Typo.h6" Class="action-link">
-                    <a href="https://www.visitgreenvillesc.com" target="_blank" class="action-link">
-                        Visit Greenville
-                    </a>
-                </MudText>
-            </MudItem>
+            <ActionItem LinkUrl="/hotels"
+                LinkText="Hotels" />
+
+            <ActionItem Target="_blank"
+                        LinkUrl="https://www.visitgreenvillesc.com"
+                        LinkText="Visit Greenville" />
         </MudGrid>
 
         <MudDivider Class="my-4" />
